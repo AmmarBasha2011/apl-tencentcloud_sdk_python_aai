@@ -1,0 +1,20 @@
+{
+  "name": "tencentcloud_sdk_python_aai",
+  "package": "tencentcloud-sdk-python-aai",
+  "version": "1.0.0",
+  "title": "مكتبة tencentcloud_sdk_python_aai للغة APL",
+  "description": "مكتبة tencentcloud للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
+  "entry": "tencentcloud_sdk_python_aai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tencentcloud-sdk-python-aai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tencentcloud_sdk_python_aai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_aai"
+}
